@@ -1,4 +1,4 @@
-v.2.1.1
+[v.2.1.1](https://github.com/mstop4/ShinyBallGenerator/releases/tag/2.1.1)
 ------
 
 - Added background music, because why not?
