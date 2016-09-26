@@ -2,6 +2,7 @@ v.2.1.1
 ------
 
 - Added background music, because why not?
+- Added Mac build
 
 v.2.1
 ------
